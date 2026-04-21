@@ -112,4 +112,4 @@ All dependencies are installed automatically in the first cell of the notebook.
 
 **Jaime Á. Rodríguez Almendros**
 Master in Economics with Data Science · University of Alicante
-[jara21@alu.ua.es]
+[jara21@alu.ua.es](mailto:jara21@alu.ua.es)
